@@ -123,11 +123,15 @@ Built and designed for Hidraup, an industrial services company (client project).
 ## 📊 GitHub in numbers
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Fabiuu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fabiuu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="180" src="assets/stats/stats.svg" alt="GitHub stats"/>
+  <img height="180" src="assets/stats/top-langs.svg" alt="Top languages"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fabiuu&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats/snake-light.svg"/>
+    <img src="assets/stats/snake-dark.svg" width="95%" alt="Contribution snake"/>
+  </picture>
 </p>
 
 ---
