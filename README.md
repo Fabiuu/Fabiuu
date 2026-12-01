@@ -17,6 +17,10 @@
   <img src="https://komarev.com/ghpvc/?username=Fabiuu&style=for-the-badge&color=4b2bd6&label=PROFILE+VIEWS"/>
 </p>
 
+<p align="center">
+  <img src="assets/omnidt-hero.gif" width="100%" alt="City at night"/>
+</p>
+
 ---
 
 ## ⚡ Who I am
