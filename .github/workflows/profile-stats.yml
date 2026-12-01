@@ -1,0 +1,27 @@
+name: profile-stats
+on:
+  schedule: [{cron: "17 6 * * *"}]
+  workflow_dispatch:
+  push: {branches: [main], paths: [".github/scripts/**", ".github/workflows/profile-stats.yml"]}
+permissions: {contents: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stats cards
+        env: {GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: python3 .github/scripts/stats.py
+      - name: Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: Fabiuu
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#00e5ff&color_dots=#161b33,#2a1f6b,#4b2bd6,#7c4dff,#00e5ff
+            dist/snake-light.svg
+      - name: Commit
+        run: |
+          mkdir -p assets/stats && cp dist/*.svg assets/stats/
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats
+          git diff --cached --quiet || (git commit -m "chore: refresh profile stats [skip ci]" && git push)
