@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f2a,50:4b2bd6,100:00e5ff&height=200&section=header&text=F%C3%A1bio%20Henrique&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%C2%B7%20CEO%20%C2%B7%20Builder%20of%20AI%20systems&descAlignY=58&descSize=18" width="100%" alt="Fábio Henrique — Developer · CEO · Builder of AI systems"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f2a,50:4b2bd6,100:00e5ff&height=200&section=header&text=F%C3%A1bio%20Henrique&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%C2%B7%20Co-owner%20%C2%B7%20Builder%20of%20AI%20systems&descAlignY=58&descSize=18" width="100%" alt="Fábio Henrique — Developer · Co-owner · Builder of AI systems"/>
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=I+build+AI+systems+that+argue+before+they+act.;Multi-agent+AI+%C2%B7+Python+%C2%B7+Next.js+%C2%B7+Security;From+idea+to+production+in+days%2C+not+months.;CEO+by+day.+Builder+by+night." alt="Typing SVG"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=I+build+AI+systems+that+argue+before+they+act.;Multi-agent+AI+%C2%B7+Python+%C2%B7+Next.js+%C2%B7+Security;From+idea+to+production+in+days%2C+not+months.;Co-owner+by+day.+Builder+by+night." alt="Typing SVG"/></a>
 </p>
 
 <p align="center">
@@ -27,11 +27,11 @@
 ## ⚡ Who I am
 
 I'm **Fábio**, 26, from **Belo Horizonte, Brazil** 🇧🇷.
-I run a company as **CEO**, work as an **IT analyst**, and spend my nights doing what I love most: **building software that shouldn't be possible for one person to build.**
+I'm a **co-owner (partner)** of an industrial company, work as an **IT analyst**, and spend my nights doing what I love most: **building software that shouldn't be possible for one person to build.**
 
 - 🎓 Studied **Information Systems** at **UNA** (software engineering, Scrum, IT governance, ITIL/COBIT, AI)
 - 👨‍🏫 Former **programming teacher**: I taught students to write their first lines of code
-- 🏢 **CEO** of a company: I know what real users, real deadlines and real money look like
+- 🏢 **Co-owner** of Hidraup, an industrial hydraulics company: I know what real users, real deadlines and real money look like
 - 🖥️ **IT analyst**: ERP (TOTVS Protheus), infrastructure, automation and security
 - 🤖 **AI orchestrator**: I direct teams of AI agents and coding models to ship complete products, fast
 - 🔐 **Security-minded**: allowlists, rate limiting, TOTP, secret scanning, PII audits before anything goes public
@@ -161,7 +161,7 @@ Built and designed for Hidraup, an industrial services company (client project).
 
 ## 🤝 Let's work together
 
-I'm open to **developer, automation and AI roles**, freelance projects and collaborations.
+I'm available for **freelance and remote projects**: websites, web apps, automation and AI agents.
 If you need someone who can take an idea, put a team of AIs to work on it and **ship it secure and live**, let's talk.
 
 <p align="center">
