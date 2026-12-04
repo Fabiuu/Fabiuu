@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/fabiuu"><img src="https://img.shields.io/badge/LinkedIn-fabiuu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.instagram.com/fabinnnnhu/"><img src="https://img.shields.io/badge/Instagram-@fabinnnnhu-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
   <a href="https://omni-day-trade.vercel.app"><img src="https://img.shields.io/badge/Omni%20Day%20Trade-Live-00E5FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="https://omniquantum.vercel.app"><img src="https://img.shields.io/badge/OmniQuantum-Live-7C4DFF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
@@ -79,7 +80,7 @@ A browser-based quantum computing platform: curated science news, research, a ci
 <tr>
 <td width="50%" valign="top">
 
-### ⏰ [Omni Day Clock](https://github.com/Fabiuu/Q-Day-Clock)
+### ⏰ [Omni Day Clock](https://github.com/Fabiuu/Omni-Day-Clock)
 **Making quantum risk readable.**
 A six-level symbolic clock that measures how close quantum computing is to breaking today's cryptography (the "Q-Day"). Study, technical matrix and presentation, built for security education and migration planning.
 
@@ -164,6 +165,7 @@ I'm open to **developer, automation and AI roles**, freelance projects and colla
 If you need someone who can take an idea, put a team of AIs to work on it and **ship it secure and live**, let's talk.
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/fabiuu"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.instagram.com/fabinnnnhu/"><img src="https://img.shields.io/badge/Say%20hi%20on%20Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
